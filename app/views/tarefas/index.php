@@ -11,8 +11,8 @@ require __DIR__ . '/../layouts/header.php'; ?>
 
 <div class="page-header">
     <div>
-        <h2>Gerenciamento Completo de Tarefas (CRUD)</h2>
-        <p>Crie, filtre, edite ou remova registros do banco de dados MySQL.</p>
+        <h2>Gerenciamento Completo de Tarefas</h2>
+        <p>Crie, filtre, edite ou remova Tarefas.</p>
     </div>
     <a href="index.php?route=tarefas/criar" class="btn btn-primary">+ Nova Tarefa</a>
 </div>
